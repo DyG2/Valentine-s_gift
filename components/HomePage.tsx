@@ -42,7 +42,7 @@ export default function HomePage({ onStart }: HomePageProps) {
           transition={{ delay: 0.8, duration: 0.8 }}
           className="text-xl md:text-2xl text-valentine-dark mb-12"
         >
-          J'ai une question spéciale pour toi... 💕
+          J&apos;ai une question <span className="text-red-600 font-bold">très spéciale</span> pour toi... 💕
         </motion.p>
 
         <motion.button
